@@ -1,0 +1,4 @@
+Compression: horizon 0.390177602260, work 13/12, direct jump 3/2, slow limit 11/12, minimum of 65536 schedules 1.083333333333
+Decompression: horizon 0.427368194146, work -59/120, direct jump -3/8, slow limit -13/24, minimum of 65536 schedules -0.491666666667
+Anharmonic example: infimum of mean work in [0.3912885093, 0.3927885094]
+Two-jump protocol improves on the direct jump by more than 47/70000.
